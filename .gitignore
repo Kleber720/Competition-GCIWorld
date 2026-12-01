@@ -1,0 +1,22 @@
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Python & Jupyter artifacts
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Model training logs & IDE config
+catboost_info/
+.vscode/
+.idea/
+
+# Local test extraction folder & old backup archive
+/tutorial/
+output/solution.zip
+
+# OS files
+Thumbs.db
+.DS_Store
